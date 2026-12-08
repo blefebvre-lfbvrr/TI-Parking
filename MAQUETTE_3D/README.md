@@ -2,7 +2,7 @@
 
 Conception mécanique de la maquette physique : socle modulaire imprimable sur une Bambu Lab A1 avec AMS lite. Le jumeau numérique, la page web et les programmes Arduino ne font pas partie de ce dossier.
 
-**Version actuelle : v01.** Elle comprend la base, la modularisation, les marquages et les pièces d'assemblage. Les supports de composants restent provisoires tant que les composants n'ont pas été mesurés.
+**Version actuelle : v02.** Par rapport à la v01, le vissage se fait directement dans le plastique, les bossages passent à Ø 8 mm et un bloc d'essai de vissage est ajouté. Elle comprend la base, la modularisation, les marquages et les pièces d'assemblage. Les supports de composants restent provisoires tant que les composants n'ont pas été mesurés.
 
 ## Dossiers
 
@@ -57,7 +57,7 @@ Pour modifier une cote, on change `params.py` puis on relance les quatre scripts
 | Butées de roue | 5 | `3_finitions/Butee_roue_*.stl` | Gris clair | 0,5 à 0,8 g |
 | Pièces de test | 7 | `0_pieces_test/` | Selon la pièce | 36 g |
 
-Visserie : **17 vis M3 × 16 autotaraudeuses pour plastique**, à tête fraisée (bordures).
+Visserie : **17 vis M3 × 16 autotaraudeuses pour plastique**, à tête fraisée, **vissées directement dans le PLA, sans insert**. Elles fixent les bordures et passent dans des avant-trous de Ø 2,5 mm percés dans des bossages de Ø 8 mm. Visser à la main, sans serrer à fond. Un même trou supporte 5 à 10 démontages environ.
 
 Total des pièces de la maquette : **environ 880 g de PLA calculés à 100 % de remplissage** d'après `verif/rapport_v01.md`. La masse réelle sera plus faible, mais elle **doit être confirmée dans Bambu Studio**, de même que les temps d'impression.
 
@@ -84,11 +84,12 @@ Ne sont **pas** exportés : les objets `*_PROVISOIRE`, c'est-à-dire les boîtie
   | Vis M3 : passage | Ø 3,4 mm |
   | Vis M3 : avant-trou | Ø 2,5 mm |
 
-## Avant d'imprimer les modules : pièces de test (environ 1 h 30, à confirmer)
+## Avant d'imprimer les modules : pièces de test (durée non vérifiée)
 
 1. **Peigne de tolérances.** La plaque compte 5 trous de 6 mm avec un jeu de 0,10 / 0,15 / 0,20 / 0,25 / 0,30 mm, repérés par 1 à 5 encoches. Le tenon fait 6 mm. Noter le plus petit trou où le tenon **glisse à la main**.
 2. **Mini-jonction.** Assembler les deux demi-blocs avec la clé. La clé doit entrer par le dessous à la main et sans jeu visible. Si elle force, augmenter `CLR_SLIDE`. Si elle flotte, le diminuer. Puis régénérer.
 3. **Échantillon de marquage.** Charger la plaque et `Test_marquage_blanc` comme un seul objet à deux pièces, en deux couleurs. On contrôle la netteté de la ligne et de la flèche, et l'aspect asphalte du plateau texturé.
+4. **Bloc d'essai de vissage.** Il porte trois avant-trous de Ø 2,4, 2,5 et 2,6 mm, repérés par 1 à 3 encoches. Visser une vraie vis dans chacun. Retenir le plus petit trou où la vis entre sans fendre le bossage, puis reporter cette valeur dans `M3_PILOT`.
 
 ## Notice de montage
 
@@ -113,4 +114,4 @@ Prendre les cotes au pied à coulisse. Pour les cartes et modules, relever aussi
 | Ultrason de la place PMR | Grove Ultrasonic Ranger ou HC-SR04 ? Dimensions |
 | Borne d'entrée | RC522, clavier 4×4 (souple ou rigide), écran LCD RGB Grove, LED et buzzer Grove |
 | Local technique | Hauteur de la Mega avec son shield et les connecteurs, modèle de NodeMCU, format de la breadboard |
-| Visserie disponible | Vis M3, inserts à chaud, aimants de 6 × 2 mm |
+| Visserie disponible | Longueur des vis M3 autotaraudeuses, aimants de 6 × 2 mm |

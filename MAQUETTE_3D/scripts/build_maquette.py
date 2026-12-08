@@ -398,6 +398,15 @@ def test_pieces(C):
         out.append(b)
     k = g.prism("Test_jonction_cle", g.bowtie_pts(ox + 140, oy - 15, True, 0.0), 0, KEY_H, T)
     out.append(k)
+    # 4. bloc d'essai de vissage direct : 3 bossages Ø8 avec avant-trous Ø2,4 / 2,5 / 2,6
+    vb = g.box("Test_vissage_bloc", ox + 260, oy, 0, ox + 300, oy + 14, 3, T)
+    g.boolean(vb, [g.cyl("b", ox + 267 + i * 13, oy + 7, 0, 17, M3_BOSS, 32) for i in range(3)], "UNION")
+    cuts = [g.cyl("p", ox + 267 + i * 13, oy + 7, 4, 18, d, 32) for i, d in enumerate(PILOT_TESTS)]
+    for i in range(3):   # repère : 1 à 3 encoches sur le bord avant
+        for j in range(i + 1):
+            cuts.append(g.box("m", ox + 264 + i * 13 + j * 2, oy - 1, 2.2, ox + 264.8 + i * 13 + j * 2, oy + 1.5, 4))
+    g.boolean(vb, cuts, "DIFFERENCE")
+    out.append(vb)
     # 3. échantillon de marquage AMS : plaque 60 x 40 avec ligne et flèche incrustées
     s0 = g.box("Test_marquage_plaque", ox + 190, oy, 0, ox + 250, oy + 40, DECK, T)
     w = [g.box("w", ox + 192, oy + 4, 0, ox + 248, oy + 6, INLAY), g.prism("w", g.arrow_pts(ox + 220, oy + 22, 1), 0, INLAY)]

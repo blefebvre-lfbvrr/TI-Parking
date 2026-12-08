@@ -31,7 +31,8 @@ KEYS_ON_SEAM_Y = [60, 190, 310, 440]  # positions X des clés sur la découpe Y 
 CURB_W, CURB_H = 8.0, 6.0
 CURBS_BACK = [(0, 125), (125, 192), (232, 375), (375, 492)]   # le long du fond (X)
 CURBS_RIGHT = [(0, 87), (87, 262), (262, 342)]                # côté droit (Y)
-M3_CLEAR, M3_PILOT, M3_BOSS = 3.4, 2.5, 7.0
+M3_CLEAR, M3_PILOT, M3_BOSS = 3.4, 2.5, 8.0   # vis M3 autotaraudeuses directement dans le PLA (sans insert)
+PILOT_TESTS = (2.4, 2.5, 2.6)              # avant-trous du bloc d essai de vissage
 
 # ---------------- Implantation (plan v0 validé) ----------------
 LANE_END = 175.0
