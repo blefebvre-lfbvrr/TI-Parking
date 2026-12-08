@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Interface 3D interactive de l'architecture électronique du projet Parking (EPF 3A, Groupe 1, Gr_C)." />
+    <meta name="theme-color" content="#0b0f17" />
+    <title>Parking G1 — Architecture électronique 3D</title>
+    <meta name="claude:search" content="Interface 3D interactive qui documente le câblage électronique d'une maquette de parking : carte Arduino Mega, shield Grove, NodeMCU ESP8266, capteurs et actionneurs. On fait tourner la scène, on éclate les composants, on clique câbles et broches pour lire leur fiche, on suit des scénarios animés et un guide de câblage. Look sombre de logiciel de CAO, proche de Fritzing ou Fusion." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b1220'/><path d='M8 22V10h7a4 4 0 010 8H8' stroke='%2338bdf8' stroke-width='3' fill='none'/></svg>" />
+    <style>
+      /* Écran de chargement affiché avant le JavaScript (chargement progressif) */
+      html, body { margin: 0; height: 100%; background: #0b0f17; color: #e2e8f0; font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; }
+      #boot { position: fixed; inset: 0; display: grid; place-items: center; text-align: center; padding: 20px; }
+      #boot .bar { width: 240px; height: 4px; background: #1c2638; border-radius: 4px; overflow: hidden; margin: 16px auto 0; }
+      #boot .bar div { width: 40%; height: 100%; background: #38bdf8; animation: boot 1.2s ease-in-out infinite; }
+      @keyframes boot { 0% { transform: translateX(-100%); } 100% { transform: translateX(260%); } }
+      #boot small { color: #8b9ab3; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-CcyH-q50.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-DX6pNdun.js">
+    <link rel="modulepreload" crossorigin href="./assets/r3f-DVpgDWmS.js">
+    <link rel="modulepreload" crossorigin href="./assets/react-Ce2J5SK6.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BdgP8sXm.css">
+  </head>
+  <body>
+    <div id="root">
+      <div id="boot">
+        <div>
+          <strong>Parking G1 · Architecture électronique 3D</strong><br />
+          <small id="boot-msg">Chargement de l’interface…</small>
+          <div class="bar"><div></div></div>
+          <noscript><p>JavaScript doit être activé pour afficher cette interface.</p></noscript>
+        </div>
+      </div>
+    </div>
+    <script>
+      // Si le script principal ne démarre pas (réseau coupé, navigateur trop ancien), on l'indique.
+      setTimeout(function () {
+        var m = document.getElementById('boot-msg');
+        if (m) m.textContent = 'Le chargement est anormalement long. Vérifiez la connexion puis rechargez la page (navigateur récent requis).';
+      }, 20000);
+    </script>
+  </body>
+</html>
