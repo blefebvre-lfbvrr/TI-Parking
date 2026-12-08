@@ -74,7 +74,7 @@ La version compilée est dans `dist/`. Elle utilise des chemins relatifs : on pe
 
 ### Option 1 : lien claude.ai (déjà en place)
 
-La version compilée est publiée comme page hébergée sur claude.ai. Elle est **privée au départ**. Pour la partager : ouvrir la page sur claude.ai, menu **Partager**, puis choisir l'accès par lien public. Pour la mettre à jour, demander à Claude de republier `dist/` sur la même page (même adresse).
+La version compilée est publiée sur claude.ai : https://claude.ai/artifact/FWww3BD9Uw1dW4SBsQENXM . Elle est **privée au départ**. Pour la partager : ouvrir la page sur claude.ai, menu **Partager**, puis choisir l'accès par lien public. Pour la mettre à jour, demander à Claude de republier `dist/` sur la même page (même adresse).
 
 Dans cette page hébergée, les téléchargements lancés par la page sont bloqués par le cadre de claude.ai (export CSV, SVG, GLB). Les fichiers sont fournis dans `docs/`, `schemas/` et `models/`, et ces boutons fonctionnent dans les options 2 et 3.
 
